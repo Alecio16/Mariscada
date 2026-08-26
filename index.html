@@ -1,0 +1,406 @@
+# index.html
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mariscada | Sabores do Mar</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#inicio" class="logo">
+                <span>🦐</span>
+                Mariscada
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="#inicio">Início</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- INÍCIO -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">SABORES QUE VÊM DO MAR</p>
+
+                <h1>Bem-vindo à <span>Mariscada</span></h1>
+
+                <p class="hero-text">
+                    Uma experiência especial para quem aprecia o melhor
+                    dos frutos do mar, com qualidade, sabor e carinho
+                    em cada prato.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#cardapio" class="btn btn-primary">
+                        Ver Cardápio
+                    </a>
+
+                    <a href="#sobre" class="btn btn-secondary">
+                        Conheça a Mariscada
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESTAQUES -->
+        <section class="highlights">
+
+            <div class="container highlights-grid">
+
+                <div class="highlight">
+                    <div class="highlight-icon">🦐</div>
+                    <h3>Frutos do Mar</h3>
+                    <p>Ingredientes selecionados para garantir sabor e qualidade.</p>
+                </div>
+
+                <div class="highlight">
+                    <div class="highlight-icon">🍽️</div>
+                    <h3>Qualidade</h3>
+                    <p>Pratos preparados com cuidado para proporcionar uma ótima experiência.</p>
+                </div>
+
+                <div class="highlight">
+                    <div class="highlight-icon">🌊</div>
+                    <h3>Sabor do Mar</h3>
+                    <p>Uma proposta inspirada nos sabores e na riqueza do litoral.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARDÁPIO -->
+        <section class="section" id="cardapio">
+
+            <div class="container">
+
+                <div class="section-title">
+                    <p>CONHEÇA NOSSOS PRATOS</p>
+                    <h2>Nosso Cardápio</h2>
+                    <span></span>
+                </div>
+
+
+                <!-- ENTRADAS -->
+                <div class="menu-category">
+
+                    <h3>🦐 Entradas</h3>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-item">
+                            <div class="menu-item-top">
+                                <h4>Bolinho de Camarão</h4>
+                                <strong>R$ 24,90</strong>
+                            </div>
+                            <p>Deliciosos bolinhos crocantes recheados com camarão.</p>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-top">
+                                <h4>Casquinha de Siri</h4>
+                                <strong>R$ 27,90</strong>
+                            </div>
+                            <p>Carne de siri temperada e gratinada, servida na casquinha.</p>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-top">
+                                <h4>Camarão Empanado</h4>
+                                <strong>R$ 32,90</strong>
+                            </div>
+                            <p>Camarões crocantes acompanhados de molho especial.</p>
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRATOS PRINCIPAIS -->
+                <div class="menu-category">
+
+                    <h3>🍽️ Pratos Principais</h3>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-item featured">
+                            <div class="menu-item-top">
+                                <h4>Moqueca de Camarão</h4>
+                                <strong>R$ 69,90</strong>
+                            </div>
+                            <p>
+                                Camarões preparados com leite de coco,
+                                tomate, pimentões e temperos especiais.
+                            </p>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-top">
+                                <h4>Peixe Grelhado</h4>
+                                <strong>R$ 54,90</strong>
+                            </div>
+                            <p>
+                                Filé de peixe grelhado acompanhado de arroz
+                                e legumes.
+                            </p>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-top">
+                                <h4>Risoto de Camarão</h4>
+                                <strong>R$ 62,90</strong>
+                            </div>
+                            <p>
+                                Risoto cremoso preparado com camarões
+                                e temperos selecionados.
+                            </p>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-top">
+                                <h4>Mariscada Especial</h4>
+                                <strong>R$ 84,90</strong>
+                            </div>
+                            <p>
+                                Uma combinação especial de camarões,
+                                mexilhões, peixe e outros frutos do mar.
+                            </p>
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SOBREMESAS -->
+                <div class="menu-category">
+
+                    <h3>🍰 Sobremesas</h3>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-item">
+                            <div class="menu-item-top">
+                                <h4>Pudim de Coco</h4>
+                                <strong>R$ 16,90</strong>
+                            </div>
+                            <p>Pudim cremoso de coco com calda de caramelo.</p>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-top">
+                                <h4>Cheesecake Tropical</h4>
+                                <strong>R$ 19,90</strong>
+                            </div>
+                            <p>Cheesecake cremoso acompanhado de calda de frutas.</p>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-top">
+                                <h4>Mousse de Maracujá</h4>
+                                <strong>R$ 14,90</strong>
+                            </div>
+                            <p>Mousse leve e cremoso com sabor refrescante.</p>
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+        <section class="about" id="sobre">
+
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <div class="about-image-content">
+                        <span>🦐</span>
+                        <h3>Mariscada</h3>
+                        <p>O sabor do mar na sua mesa.</p>
+                    </div>
+                </div>
+
+                <div class="about-content">
+
+                    <p class="section-label">SOBRE NÓS</p>
+
+                    <h2>Uma experiência feita para você</h2>
+
+                    <p>
+                        A Mariscada é um restaurante especializado em
+                        frutos do mar, criado com o objetivo de oferecer
+                        refeições saborosas e de qualidade em um ambiente
+                        agradável e acolhedor.
+                    </p>
+
+                    <p>
+                        Nossa proposta é valorizar os sabores do mar,
+                        proporcionando aos clientes uma experiência
+                        gastronômica especial.
+                    </p>
+
+                    <p>
+                        O projeto também busca desenvolver um modelo de
+                        negócio com potencial de crescimento e expansão
+                        através de franquias.
+                    </p>
+
+                    <div class="about-values">
+
+                        <div>
+                            <strong>Qualidade</strong>
+                            <span>Ingredientes selecionados</span>
+                        </div>
+
+                        <div>
+                            <strong>Sabor</strong>
+                            <span>Receitas especiais</span>
+                        </div>
+
+                        <div>
+                            <strong>Experiência</strong>
+                            <span>Ambiente agradável</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section class="section contact-section" id="contato">
+
+            <div class="container">
+
+                <div class="section-title">
+                    <p>FALE CONOSCO</p>
+                    <h2>Entre em Contato</h2>
+                    <span></span>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Endereço</h3>
+                        <p>Av. dos Oceanos, 123<br>Centro - São Paulo/SP</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Telefone</h3>
+                        <p>(11) 99999-9999</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">🕐</div>
+                        <h3>Funcionamento</h3>
+                        <p>Terça a Domingo<br>11h às 23h</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-button-area">
+
+                    <p>
+                        Gostou do nosso cardápio? Entre em contato conosco!
+                    </p>
+
+                    <a
+                        href="https://wa.me/5511999999999"
+                        target="_blank"
+                        class="btn btn-primary"
+                    >
+                        💬 Falar pelo WhatsApp
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#inicio" class="logo footer-logo">
+                    <span>🦐</span>
+                    Mariscada
+                </a>
+
+                <p>
+                    O sabor do mar na sua mesa.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#inicio">Início</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Mariscada. Projeto desenvolvido para fins acadêmicos.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
